@@ -68,7 +68,7 @@ The current version of MonteRay.
 
 ### .download ( ) : `null`
 
-Save the resulting rendered image by downloading at current resolution.
+Save the resulting rendered image by downloading at the current resolution.
 
 ### [.render](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.render) ( scene : `Scene`, camera : `Camera` ) : `null`
 
