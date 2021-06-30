@@ -1,2 +1,2 @@
-# MonteRay - A Three.js path tracing renderer
+## MonteRay - A Three.js path tracing renderer
  - [API Reference](API-Reference)
