@@ -48,17 +48,21 @@ options - (optional) An object with properties to initialize the renderer.
 
     Whether to enable recursive direct light bouncing. This option fixes refractive material shadows and adds reflected light, but also generates refraction-related noise. Default is **false**.
 
+&nbsp;
+
 ## Constants
 
 ### .VERSION : `String`
 
 The current version of MonteRay.
 
+&nbsp;
+
 ## Properties
 
 ### [.domElement](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.domElement) : `HTMLCanvasElement`
 
-### 
+&nbsp;
 
 ## Methods
 
