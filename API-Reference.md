@@ -18,7 +18,7 @@ options - (optional) An object with properties to initialize the renderer.
 
  - BVHAcceleration : `Boolean`
 
-    Whether to use BVH Accelerated raycasting. Requires [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh). Default is **true**.
+    Whether to use BVH Accelerated raycasting. Requires [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) and Three.js r123 or later. Default is **true**.
 
  - pixelBatchSize : `Number`
 
