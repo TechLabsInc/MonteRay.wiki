@@ -48,6 +48,10 @@ options - (optional) An object with properties to initialize the renderer.
 
     Whether to enable recursive direct light bouncing. This option fixes refractive material shadows and adds reflected light, but also generates refraction-related noise. Default is **false**.
 
+ - **renderMode** : `MonteRay.DepthRenderMode`, `MonteRay.RandomRenderMode`, `MonteRay.LinearRenderMode`, `MonteRay.CenterRenderMode`
+
+    What order to render the pixels on the screen. Default is **MonteRay.DepthRenderMode**.
+
 &nbsp;
 
 ## Constants
@@ -55,6 +59,13 @@ options - (optional) An object with properties to initialize the renderer.
 ### .VERSION : `String`
 
 The current version of MonteRay.
+
+### .DepthRenderMode
+### .RandomRenderMode
+### .LinearRenderMode
+### .CenterRenderMode
+
+These specify the order to render the pixels to render certain parts of the image first. Any can be used in the `renderMode` option when initializing a `MonteRay.PathtracingRenderer`.
 
 &nbsp;
 
